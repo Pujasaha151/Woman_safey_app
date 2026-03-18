@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    tools:context=".HomepageActivity"
+        android:background="@drawable/girlbac11"
+          >
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="700dp"
+        android:orientation="vertical">
+
+
+    </LinearLayout>
+
+
+    <ImageButton
+        android:id="@+id/imageButton5"
+        android:layout_width="97dp"
+        android:layout_height="104dp"
+        android:importantForAccessibility="no"
+        android:onClick="onClickSOS"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.90"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.049"
+        app:srcCompat="@drawable/sosbut" />
+
+    <ImageButton
+        android:id="@+id/imageButton8"
+        android:layout_width="120dp"
+        android:layout_height="94dp"
+        android:background="@null"
+        android:importantForAccessibility="no"
+        android:onClick="onClickSafe"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias=".90"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.614"
+
+        app:srcCompat="@drawable/safebutton" />
+
+    <ImageButton
+        android:id="@+id/imageButton7"
+        android:layout_width="114dp"
+        android:layout_height="110dp"
+        android:layout_marginTop=".5dp"
+        android:background="@null"
+        android:importantForAccessibility="no"
+        android:onClick="gotoSettings"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintVertical_bias="0.034"
+        app:srcCompat="@drawable/settingbutton" />
+
+    <ImageButton
+        android:id="@+id/imageButton6"
+        android:layout_width="100dp"
+        android:layout_height="120dp"
+        android:background="@null"
+        android:importantForAccessibility="no"
+        android:onClick="gotoShop"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.046"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.029"
+        app:srcCompat="@drawable/shopbut" />
+
+
+
+
+</LinearLayout>
+
